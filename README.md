@@ -31,8 +31,9 @@ Aplicação web CRUD desenvolvida com **Python**, **Flask** e **SQLite3** para g
 ### 1. Clone o repositório
 ```bash
 git clone https://github.com
-cd SEU_REPOSITORIO
+cd primeiro_crud_de_clientes
 ```
+
 
 ### 2. Crie e ative o ambiente virtual (`.venv`)
 
