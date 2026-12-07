@@ -1,0 +1,30 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask (pasta instance e logs)
+instance/
+.webassets-cache
+
+# Banco de dados SQLite3 (evita subir dados locais/de teste)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Variáveis de ambiente e chaves secretas (SECRET_KEY do Flask)
+.env
+*.env
+
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
